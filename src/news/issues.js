@@ -14,6 +14,7 @@
  */
 
 export const issues = [
+  { nr: 36, season: "Sommer, Jahr 2 (September 2026)",    href: "https://online.fliphtml5.com/idohu/ldjz/", shot: "https://online.fliphtml5.com/idohu/ldjz/files/shot.jpg" },
   { nr: 35, season: "Sommer, Jahr 2 (August 2026)",       href: "https://online.fliphtml5.com/fwfcb/qjvo/", shot: "https://online.fliphtml5.com/fwfcb/qjvo/files/shot.jpg" },
   { nr: 34, season: "Sommer, Jahr 2 (Juni/Juli 2026)",     href: "https://online.fliphtml5.com/idohu/ztbc/", shot: "https://online.fliphtml5.com/idohu/ztbc/files/shot.jpg" },
   { nr: 33, season: "Sommer, Jahr 2 (Mai 2026)",           href: "https://online.fliphtml5.com/idohu/vuwm/", shot: "https://online.fliphtml5.com/idohu/vuwm/files/shot.jpg" },

@@ -6,7 +6,7 @@
    raAnalyzeNet(), raCopyExport(), raImportPrompt(), raClearAll(),
    raIgnoreWorld(). */
 
-import { worlds } from '../../data/worlds.js?v=202609230614';
+import { worlds } from '../../data/worlds.js?v=202609302052';
 
 (function(){
 

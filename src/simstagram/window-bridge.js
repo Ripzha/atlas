@@ -19,7 +19,7 @@ import {
   openLikePopup,
   openPost,
   refreshCmts,
-} from './main.js?v=202609230614';
+} from './main.js?v=202609302052';
 
 Object.assign(window, {
   autoH,
